@@ -1,0 +1,12 @@
+# Lightweight Flow-Based IDS/IPS — Python dependencies
+# Install with:  pip install -r requirements.txt --break-system-packages
+#
+# All are pure-Python wheels available on PyPI (NFR-10): no compilation needed.
+
+scapy>=2.5.0        # real-time packet capture and TCP flag inspection (Stage One)
+Flask>=3.0.0        # dashboard backend (FR-09)
+PyYAML>=6.0         # external configuration file (NFR-09)
+psutil>=5.9.0       # memory-footprint sampling for the metrics table (NFR-06)
+
+# Optional, only for the pytest runner:
+pytest>=7.0.0
